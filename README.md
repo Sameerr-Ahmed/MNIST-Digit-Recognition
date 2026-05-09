@@ -1,7 +1,5 @@
-# MNIST-Digit-Recognition
-MNIST Digit Recognition using PyTorch. CNN trained on 70,000 handwritten digits. Achieved 98% accuracy. Includes GUI for real-time predictions on custom images.
-
 ## MNIST Digit Recognition
+
 ## Project Overview
 This project recognizes handwritten digits (0-9) using a deep learning model built with PyTorch. It includes a graphical interface to test your own handwritten digit images.
 
