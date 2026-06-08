@@ -67,7 +67,7 @@ If you want to check PyTorch version:
 python -c "import torch; print(torch.__version__)"
 
 ## Author
-Sameer Ahmed 
+Sameer Ahmed and Saif ur Rehman
 
 ## Date
 April 2026
